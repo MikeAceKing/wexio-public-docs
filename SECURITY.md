@@ -1,22 +1,5 @@
-# Security
+# Report a security issue
 
-Updated: 2026-07-04
+Send suspected SBCOS or Wexio security issues privately to [admin@wexio.be](mailto:admin@wexio.be?subject=SBCOS%20security%20report). Include the affected feature, when you noticed it and the impact you observed. Keep credentials and customer data out of public issues.
 
-This repository contains public Wexio documentation.
-
-To report a suspected security issue, contact `admin@wexio.be` privately.
-
-Please do not publish sensitive security reports in public issues.
-
-## Priority areas
-
-- workspace separation;
-- authentication and role behavior;
-- document access;
-- administrative actions;
-- provider configuration;
-- public documentation accuracy.
-
-## Public boundary
-
-This repository does not publish internal proof details or operational evidence.
+See [responsible disclosure](docs/security/responsible-disclosure.md) and the [SBCOS security overview](docs/security/security-overview.md).

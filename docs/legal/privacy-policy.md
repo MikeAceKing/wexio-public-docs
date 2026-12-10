@@ -1,44 +1,15 @@
-# Privacy policy
+# SBCOS privacy and GDPR
 
-Last updated: 2026-07-04
+Reviewed 10 December 2026.
 
-This is an informational template and must be reviewed before unrestricted production rollout.
+For SBCOS workspace privacy, start with the [SBCOS GDPR guide](https://sbcos.be/en/gdpr). For Wexio’s general sites and services, see the [Wexio privacy notice](https://wexio.be/en/privacy) and [Wexio legal information](https://wexio.be/en/legal).
 
-## Controller
+Wexio is a controller where it determines the purposes and means of processing, such as responding to direct enquiries. When an organization decides how and why personal data is used in its SBCOS workspace, it is the controller for that use. Wexio acts as a processor where it handles that data on the organization’s behalf under documented instructions.
 
-- Trade name: Wexio
-- Legal entity and registered address: TODO
-- Enterprise number / VAT: TODO
-- Privacy contact: `admin@wexio.be`
+## Exercise your rights
 
-## Data categories
+Depending on the circumstances, the GDPR provides rights of access, correction, erasure, restriction, portability and objection. You may withdraw consent at any time for processing based on consent. Ask the appropriate controller about the lawful basis, recipients, retention and any transfers that apply to your data.
 
-Depending on the interaction, Wexio may process:
+Contact your organization about data it controls. For data controlled by Wexio, email [admin@wexio.be](mailto:admin@wexio.be) with the account or service involved and the right you wish to exercise. Keep passwords and sign-in codes private. See the [deletion procedure](https://wexio.be/en/data-deletion) for deletion requests, including data related to supported Meta integrations.
 
-- contact and demonstration-request information;
-- account, registration, membership, and support information;
-- technical security and operational logs;
-- workspace data submitted under a customer agreement;
-- communication and preference information.
-
-## Purposes and legal bases
-
-Processing may support requested communication, pre-contractual steps, contract delivery, security, legal obligations, and legitimate operational interests. Consent is used where required. The exact legal basis depends on context and must be documented before broader rollout.
-
-## Recipients and processors
-
-Authorized Wexio personnel and contracted service providers may receive data when necessary. A current subprocessor list, hosting details, and transfer assessment are TODO items for contractual publication.
-
-## Retention
-
-Retention periods depend on the data category, contract, security need, and legal obligation. The final retention schedule is TODO and requires legal review.
-
-## Rights
-
-Subject to applicable conditions, individuals may request access, correction, deletion, restriction, portability, or objection and may lodge a complaint with the competent supervisory authority.
-
-Requests can be sent to `admin@wexio.be`. Identity verification may be required.
-
-## Reference
-
-- [Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+You can lodge a complaint with a competent supervisory authority, such as the [Belgian Data Protection Authority](https://www.dataprotectionauthority.be/citizen/actions/lodge-a-complaint). The rights and response time rules are set out in [GDPR Articles 12–22 and 77](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).

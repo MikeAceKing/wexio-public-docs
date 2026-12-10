@@ -1,8 +1,18 @@
 # Wexio Public Documentation Index
 
-Updated: 2026-07-05
+Updated: 2026-12-10
 
 This repository contains public documentation for Wexio and SBCOS by Wexio.
+
+## Privacy, security and assurance
+
+- [Privacy and GDPR](legal/privacy-policy.md)
+- [Data processing and DPA information](legal/data-processing.md)
+- [Security overview](security/security-overview.md)
+- [Certifications and assurance](security/certifications.md)
+- [Responsible disclosure](security/responsible-disclosure.md)
+- [Cookies and browser storage](legal/cookie-policy.md)
+- [Legal information](legal/legal-notice.md)
 
 ## Product
 

@@ -1,23 +1,7 @@
-# Website terms of use
+# Public website and service terms
 
-Updated: 2026-07-04
+Reviewed 10 December 2026.
 
-These terms are an informational template for the public Wexio documentation repository.
+See the [Wexio terms of use](https://wexio.be/en/terms) for the public website and general service information. Terms for an SBCOS workspace are set by the agreement applicable to the organization. See [Wexio legal information](legal-notice.md) for contracting-party enquiries.
 
-## Scope
-
-This repository provides public documentation about Wexio and SBCOS by Wexio.
-
-It does not provide application access, customer workspace access, or production service terms.
-
-## Use of content
-
-Public availability does not grant permission to copy, sell, sublicense, or create derivative works unless Wexio gives written permission.
-
-## Accuracy
-
-Wexio aims to keep public documentation accurate and aligned with current pilot status. Historical wording must not override the latest public status.
-
-## Current status
-
-Wexio is ready for selected controlled pilot demonstrations only.
+The license for public documentation is stated in the repository’s [LICENSE](../../LICENSE).

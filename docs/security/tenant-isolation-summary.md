@@ -1,6 +1,6 @@
 # Tenant-isolation summary
 
-Updated: 2026-07-04
+Tested 4 July 2026.
 
 Wexio completed a live two-way tenant-isolation proof using two controlled non-customer workspaces and separate users.
 
@@ -16,6 +16,6 @@ The proof covered representative areas such as workspace loading, module navigat
 
 This public summary does not include proof identities, environment details, access material, internal markers, or raw logs.
 
-## Current decision
+## Scope of the result
 
-The result supports selected controlled pilot demonstrations. It does not authorize unrestricted public production rollout.
+The result applies to the tested surfaces and configuration at the time of the July 2026 review. The [SBCOS security overview](security-overview.md) describes the product’s public security controls.

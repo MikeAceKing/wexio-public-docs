@@ -1,10 +1,20 @@
 # Wexio Public Documentation
 
-Updated: 2026-07-05
+Updated: 2026-12-10
 
-Wexio is the company and master brand behind **SBCOS by Wexio**, a modular SaaS Business Cloud Operating System for companies.
+Wexio is the brand behind **SBCOS by Wexio**, a modular SaaS Business Cloud Operating System for companies.
 
-SBCOS brings users, roles, modules, personal workspaces, documents, operational data, and workflows into one secure cloud workspace.
+SBCOS brings users, roles, modules, personal workspaces, documents, operational data, and workflows into one cloud workspace.
+
+## Privacy, security and assurance
+
+- [Privacy and GDPR](docs/legal/privacy-policy.md)
+- [Data processing and DPA information](docs/legal/data-processing.md)
+- [Security overview](docs/security/security-overview.md)
+- [Certifications and assurance](docs/security/certifications.md)
+- [Responsible disclosure](docs/security/responsible-disclosure.md)
+- [Cookies and browser storage](docs/legal/cookie-policy.md)
+- [Legal information](docs/legal/legal-notice.md)
 
 ## Main documentation
 

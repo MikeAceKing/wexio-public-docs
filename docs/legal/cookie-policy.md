@@ -1,19 +1,7 @@
-# Cookie and local-storage policy
+# Cookies and browser storage
 
-Updated: 2026-07-04
+Reviewed 10 December 2026.
 
-This page is an informational template and must be reviewed before unrestricted commercial rollout.
+The public website stores language and theme preferences in your browser’s local storage. Use the site controls to change them or your browser settings to clear them. On wexio.be and some of its subdomains, the preference cookie `wexio-public-theme` can remember the selected theme for up to one year. Links between Wexio and SBCOS public sites can also carry the selected theme. Signing into a workspace can require session storage mechanisms. Linked services have their own privacy information.
 
-## Current categories
-
-Wexio public documentation may use essential technical storage only where needed for normal website operation.
-
-Future analytics, support, or marketing tools must be documented before activation.
-
-## Pilot boundary
-
-A customer or pilot workspace may require a separate cookie and local-storage explanation depending on the enabled features.
-
-## Contact
-
-Questions can be sent to admin@wexio.be.
+See the [Wexio cookie notice](https://wexio.be/en/cookies) and the [SBCOS privacy and GDPR guide](https://sbcos.be/en/gdpr). Email [admin@wexio.be](mailto:admin@wexio.be) with questions about the site or service you use.

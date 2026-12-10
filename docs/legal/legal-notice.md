@@ -1,25 +1,7 @@
-# Legal notice
+# Wexio legal information
 
-Updated: 2026-07-04
+Reviewed 10 December 2026.
 
-This page is a public legal-information template for Wexio. It must be completed and reviewed before unrestricted commercial rollout.
+Wexio is the trading name published for SBCOS. See the [Wexio legal notice](https://wexio.be/en/legal). Wexio directs requests for full legal details, including the legal name, enterprise or VAT number and business address, to [admin@wexio.be](mailto:admin@wexio.be).
 
-## Publisher
-
-- Trade name: Wexio
-- Founder / publisher: Michael Martin Belber
-- Contact: admin@wexio.be
-- Registered address: to be completed after legal review
-- Company or VAT number: to be completed after legal review
-
-## Product
-
-Wexio is the company and master brand behind SBCOS by Wexio.
-
-## Intellectual property
-
-Unless otherwise agreed in writing, Wexio documentation, names, product language, and public materials remain protected by copyright and other applicable rights.
-
-## Status boundary
-
-Current product status: selected controlled pilot demonstrations only.
+The [Wexio terms page](https://wexio.be/en/terms) describes general terms. Your applicable written agreement sets the terms for your SBCOS service. See the [SBCOS privacy and GDPR guide](https://sbcos.be/en/gdpr) for privacy requests.
