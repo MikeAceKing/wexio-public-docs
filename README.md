@@ -8,6 +8,8 @@ SBCOS brings users, roles, modules, personal workspaces, documents, operational 
 
 ## Privacy, security and assurance
 
+- [SBCOS Trust Center](docs/security/trust-center.md)
+
 - [Privacy and GDPR](docs/legal/privacy-policy.md)
 - [Data processing and DPA information](docs/legal/data-processing.md)
 - [Security overview](docs/security/security-overview.md)

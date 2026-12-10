@@ -6,6 +6,8 @@ This repository contains public documentation for Wexio and SBCOS by Wexio.
 
 ## Privacy, security and assurance
 
+- [SBCOS Trust Center](security/trust-center.md)
+
 - [Privacy and GDPR](legal/privacy-policy.md)
 - [Data processing and DPA information](legal/data-processing.md)
 - [Security overview](security/security-overview.md)

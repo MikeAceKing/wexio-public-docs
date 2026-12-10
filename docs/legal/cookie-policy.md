@@ -2,6 +2,6 @@
 
 Reviewed 10 December 2026.
 
-The public website stores language and theme preferences in your browser’s local storage. Use the site controls to change them or your browser settings to clear them. On wexio.be and some of its subdomains, the preference cookie `wexio-public-theme` can remember the selected theme for up to one year. Links between Wexio and SBCOS public sites can also carry the selected theme. Signing into a workspace can require session storage mechanisms. Linked services have their own privacy information.
+The public Wexio and SBCOS pages keep the chosen language for the browser session. They save the consent choice on each site for 180 days. If you allow theme storage, the theme can be saved locally and Wexio can use the wexio-public-theme preference cookie across its participating sites. The [cookie preferences page](https://sbcos.be/en/cookies) allows you to accept, reject or withdraw that choice. Authenticated workspaces and linked external services have separate mechanisms.
 
 See the [Wexio cookie notice](https://wexio.be/en/cookies) and the [SBCOS privacy and GDPR guide](https://sbcos.be/en/gdpr). Email [admin@wexio.be](mailto:admin@wexio.be) with questions about the site or service you use.
