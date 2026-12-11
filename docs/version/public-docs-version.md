@@ -31,7 +31,12 @@ The SBCOS Trust Center was published on 11 December 2026. The guides and downloa
 
 ## SBCOS and WexStore releases
 
-SBCOS **2026.12.41** went live on 11 December 2026. The current WexStore version is **1.16.20**. Open **Info** in WexStore to check the versions running in your workspace.
+SBCOS **2026.12.42** went live on 11 December 2026. The current WexStore version is **1.16.20**. Open **Info** in WexStore to check the versions running in your workspace.
+
+
+- FR — Sur Touch OS, retrouvez les derniers tickets de Support au retour à l’accueil pendant leur actualisation.
+- NL — Op Touch OS blijven de laatste supporttickets zichtbaar op het startscherm terwijl de lijst wordt vernieuwd.
+- EN — On Touch OS, your latest support tickets stay visible when you return to Home while the list refreshes.
 
 - FR — Les changements de modules se répercutent sur vos appareils connectés au même espace.
 - NL — Modulewijzigingen verschijnen op uw verbonden apparaten in dezelfde werkruimte.
