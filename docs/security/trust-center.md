@@ -1,6 +1,6 @@
 # SBCOS Trust Center
 
-Documentation revision 2026-12-10.
+Published on 11 December 2026. The Trust Center has 15 guides per language and five downloadable PDFs per language.
 
 | Topic | Français | Nederlands | English |
 | --- | --- | --- | --- |
@@ -20,4 +20,4 @@ Documentation revision 2026-12-10.
 | Privacy requests | [FR](https://sbcos.be/fr/privacy-requests) | [NL](https://sbcos.be/nl/privacy-requests) | [EN](https://sbcos.be/en/privacy-requests) |
 | Public PDFs | [FR](https://sbcos.be/fr/downloads) | [NL](https://sbcos.be/nl/downloads) | [EN](https://sbcos.be/en/downloads) |
 
-For a service-specific agreement or subprocessor register, use the privacy request page. For data managed by your organization, contact that organization first. The status page displays checks of the public URLs and demo sign-in from one monitoring location.
+The privacy request page gives the Wexio email channel for requests about personal data and service documents. Contact your organization first about data it manages. The system status page links to the public sites and demo sign-in and gives the Wexio support contact.

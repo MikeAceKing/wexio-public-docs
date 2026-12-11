@@ -1,12 +1,12 @@
 # Public documentation version
 
-Updated: 2026-07-05
+Updated: 2026-12-11
 
-Current public documentation version: **1.1.0**
+Current public documentation version is **1.2.0**.
 
-## Scope of this version
+## Version 1.1.0
 
-This version adds broader public information for:
+This release expanded the following public information.
 
 - product overview;
 - users and roles;
@@ -23,4 +23,8 @@ This is a documentation version. It is not an application release number.
 
 ## Trust Center revision
 
-The 10 December 2026 Trust Center candidate adds a localized public index for privacy, data processing, security, preferences, legal information, status, AI, requests and downloadable guides. The published documentation remains version 1.1.0 until the new guide URLs are live.
+The SBCOS Trust Center was published on 11 December 2026. The guides and downloads are available in French, Dutch and English. [Trust Center index](../security/trust-center.md)
+
+- FR — Les guides de confidentialité, sécurité et conformité de SBCOS sont consultables et téléchargeables depuis le Centre de confiance.
+- NL — De informatie over privacy, beveiliging en naleving is beschikbaar via het SBCOS Trust Center, met downloadbare gidsen.
+- EN — The SBCOS Trust Center publishes privacy, security and assurance information, with downloadable guides.

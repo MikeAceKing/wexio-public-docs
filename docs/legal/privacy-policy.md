@@ -8,7 +8,7 @@ Wexio is a controller where it determines the purposes and means of processing, 
 
 ## Exercise your rights
 
-Use the [privacy request form](https://sbcos.be/en/privacy-requests) for a request concerning Wexio. The recipient may verify your identity or authority before acting. Keep the receipt reference for follow-up.
+The [privacy requests page](https://sbcos.be/en/privacy-requests) explains how to email Wexio. Wexio may verify your identity or authority before acting.
 
 Depending on the circumstances, the GDPR provides rights of access, correction, erasure, restriction, portability and objection. You may withdraw consent at any time for processing based on consent. Ask the appropriate controller about the lawful basis, recipients, retention and any transfers that apply to your data.
 
