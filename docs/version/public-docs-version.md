@@ -31,7 +31,11 @@ The SBCOS Trust Center was published on 11 December 2026. The guides and downloa
 
 ## SBCOS and WexStore releases
 
-SBCOS **2026.12.40** and WexStore **1.16.20** went live on 11 December 2026. Open **Info** in WexStore to check the versions running in your workspace.
+SBCOS **2026.12.41** went live on 11 December 2026. The current WexStore version is **1.16.20**. Open **Info** in WexStore to check the versions running in your workspace.
+
+- FR — Les changements de modules se répercutent sur vos appareils connectés au même espace.
+- NL — Modulewijzigingen verschijnen op uw verbonden apparaten in dezelfde werkruimte.
+- EN — Module changes sync across your connected devices in the same workspace.
 
 - FR — La fiche Éditeur d’images est disponible dans votre langue avec des captures sur ordinateur et téléphone. [Fiche publique](https://wexstore.wexio.be/fr/apps/sbcos-app-image-editor/)
 - NL — De Afbeeldingseditor heeft een Nederlandstalige fiche met beelden van de computer- en telefooninterface. [Openbare fiche](https://wexstore.wexio.be/nl/apps/sbcos-app-image-editor/)
