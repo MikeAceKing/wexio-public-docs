@@ -1,6 +1,6 @@
 {
   "name": "wexio-public-docs",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Public documentation for Wexio and SBCOS by Wexio",
   "scripts": {

@@ -2,7 +2,7 @@
 
 Updated: 2026-12-11
 
-Current public documentation version is **1.2.0**.
+Current public documentation version is **1.2.1**.
 
 ## Version 1.1.0
 
@@ -31,8 +31,11 @@ The SBCOS Trust Center was published on 11 December 2026. The guides and downloa
 
 ## SBCOS and WexStore releases
 
-SBCOS **2026.12.42** went live on 11 December 2026. The current WexStore version is **1.16.20**. Open **Info** in WexStore to check the versions running in your workspace.
+SBCOS **2026.12.43** went live on 11 December 2026. The current WexStore version is **1.16.21**. Open **Info** in WexStore to check the versions running in your workspace.
 
+- FR — Consultez et téléchargez les documents disponibles pour votre abonnement depuis Facturation 1.1.2, sur ordinateur ou sur téléphone. [Fiche Facturation](https://wexstore.wexio.be/fr/apps/sbcos-app-billing-manager/)
+- NL — Bekijk en download de beschikbare documenten van je abonnement in Facturatie 1.1.2 op je computer of telefoon. [Facturatiefiche](https://wexstore.wexio.be/nl/apps/sbcos-app-billing-manager/)
+- EN — View and download the documents available for your subscription in Billing 1.1.2 on desktop or phone. [Billing listing](https://wexstore.wexio.be/en/apps/sbcos-app-billing-manager/)
 
 - FR — Sur Touch OS, retrouvez les derniers tickets de Support au retour à l’accueil pendant leur actualisation.
 - NL — Op Touch OS blijven de laatste supporttickets zichtbaar op het startscherm terwijl de lijst wordt vernieuwd.
